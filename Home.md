@@ -6,7 +6,7 @@ Recommended hyper-parameters
 
 update_frequency -- 4
 
-learning_rate -- 0.0005/0.01
+learning_rate -- 0.00001
 
 reward_decay -- 0.5
 
